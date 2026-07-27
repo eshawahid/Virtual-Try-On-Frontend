@@ -1,0 +1,11 @@
+.env.local
+.next/
+.vscode/
+__pycache__/
+*.pyc
+node_modules/
+analytics.db
+chroma_db/
+*.pdf
+*.pptx
+node_modules

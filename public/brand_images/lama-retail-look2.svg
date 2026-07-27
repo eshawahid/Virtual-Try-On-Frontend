@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" style="background: linear-gradient(140deg,#0f172a,#1f2937);">
+  <defs>
+    <linearGradient id="lama2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="116" width="512" height="568" rx="80" fill="#0b1220" stroke="#1f2937" stroke-width="12"/>
+  <path d="M206 254h228c16 0 28 12 28 28v224c0 16-12 28-28 28H206c-16 0-28-12-28-28V282c0-16 12-28 28-28z" fill="#111827" stroke="url(#lama2)" stroke-width="12"/>
+  <rect x="240" y="304" width="160" height="140" rx="30" fill="#1f2937" stroke="#fbbf24" stroke-width="10"/>
+  <path d="M240 506c18-44 46-70 80-70s62 26 80 70" fill="none" stroke="#fb923c" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="642" fill="#fffbeb" font-size="46" font-family="'Segoe UI',sans-serif" text-anchor="middle">LAMA RETAIL</text>
+  <text x="320" y="690" fill="#fde68a" font-size="22" font-family="'Segoe UI',sans-serif" text-anchor="middle">Layered set • amber</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" style="background: linear-gradient(160deg,#111827,#0f172a);">
+  <defs>
+    <linearGradient id="break3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="66" y="118" width="508" height="564" rx="76" fill="#0b1220" stroke="#1f2937" stroke-width="12"/>
+  <path d="M212 252h216c16 0 28 12 28 28v220c0 16-12 28-28 28H212c-16 0-28-12-28-28V280c0-16 12-28 28-28z" fill="#111827" stroke="url(#break3)" stroke-width="12"/>
+  <rect x="244" y="302" width="152" height="136" rx="28" fill="#1f2937" stroke="#fb7185" stroke-width="10"/>
+  <path d="M242 502c18-42 46-68 78-68s60 26 78 68" fill="none" stroke="#f97316" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="642" fill="#ffe4e6" font-size="46" font-family="'Segoe UI',sans-serif" text-anchor="middle">BREAKOUT</text>
+  <text x="320" y="690" fill="#fed7aa" font-size="22" font-family="'Segoe UI',sans-serif" text-anchor="middle">Cozy knit • ember</text>
+</svg>

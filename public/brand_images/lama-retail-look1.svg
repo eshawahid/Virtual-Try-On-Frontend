@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" style="background: radial-gradient(circle at 70% 20%,#f59e0b,#0f172a 60%);">
+  <rect x="68" y="120" width="504" height="560" rx="78" fill="#0b1220" stroke="#1f2937" stroke-width="12"/>
+  <path d="M208 252h224c16 0 28 12 28 28v222c0 16-12 28-28 28H208c-16 0-28-12-28-28V280c0-16 12-28 28-28z" fill="#111827" stroke="#f59e0b" stroke-width="12"/>
+  <rect x="238" y="300" width="164" height="144" rx="32" fill="#1f2937" stroke="#fcd34d" stroke-width="10"/>
+  <circle cx="320" cy="360" r="54" fill="#f59e0b" opacity="0.35"/>
+  <path d="M246 504c18-44 46-70 74-70s56 26 74 70" fill="none" stroke="#fcd34d" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="642" fill="#fef3c7" font-size="46" font-family="'Segoe UI',sans-serif" text-anchor="middle">LAMA RETAIL</text>
+  <text x="320" y="690" fill="#fde68a" font-size="22" font-family="'Segoe UI',sans-serif" text-anchor="middle">Soft cardigan • honey</text>
+</svg>

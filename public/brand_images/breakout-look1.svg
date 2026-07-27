@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" style="background: linear-gradient(135deg,#111827,#0f172a);">
+  <defs>
+    <linearGradient id="break1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="120" width="512" height="560" rx="72" fill="#0b1220" stroke="#1f2937" stroke-width="12"/>
+  <path d="M210 250h220c16 0 28 12 28 28v224c0 16-12 28-28 28H210c-16 0-28-12-28-28V278c0-16 12-28 28-28z" fill="#111827" stroke="url(#break1)" stroke-width="12"/>
+  <rect x="240" y="300" width="160" height="140" rx="30" fill="#1f2937" stroke="#f472b6" stroke-width="10"/>
+  <path d="M238 510c18-44 46-70 82-70s64 26 82 70" fill="none" stroke="#c084fc" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="642" fill="#e2e8f0" font-size="46" font-family="'Segoe UI',sans-serif" text-anchor="middle">BREAKOUT</text>
+  <text x="320" y="690" fill="#f9a8d4" font-size="22" font-family="'Segoe UI',sans-serif" text-anchor="middle">Playful tee • lilac</text>
+</svg>
